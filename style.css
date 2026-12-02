@@ -252,7 +252,6 @@ a:focus-visible {
 .c2 { --c: #4aa8ff; top: 20%; right: 2%;  animation-delay: -1.5s; }           /* CSS */
 .c3 { --c: #f7df1e; bottom: 2%;  left: 6%;  animation-delay: -3s; }           /* JavaScript */
 .c4 { --c: #35c0ff; bottom: 30%; right: 0;  animation-delay: -2s; }           /* VS Code */
-.c5 { --c: #e8805c; bottom: 20%; left: -4%; animation-delay: -4s; }           /* Claude AI */
 
 /* Brillo que cruza el chip al pasar el mouse */
 .chip::after {
